@@ -604,7 +604,7 @@ window.NEXO_ARTICLES = [
     faq: [
       {
         q: "¿Cuáles son los pasos para constituir una sociedad en Honduras?",
-        a: "En orden: constitución de la sociedad (por lo general, escritura pública ante notario) e inscripción en el Registro Público Mercantil del Instituto de la Propiedad; solicitud del RTN ante el SAR; autorización de facturación; permiso de operación municipal; licencias especiales según el rubro, como la licencia sanitaria de la ARSA; e inscripciones laborales ante el IHSS y el RAP antes de contratar al primer trabajador, y ante el INFOP cuando corresponda por el número de trabajadores."
+        a: "En orden: constitución de la sociedad (por lo general, escritura pública ante notario) e inscripción en el Registro Público Mercantil del Instituto de la Propiedad; solicitud del RTN ante el SAR; autorización de facturación; permiso de operación municipal; licencias especiales según el rubro, como la licencia sanitaria de la ARSA, que puede tramitarse en paralelo al permiso municipal; e inscripciones laborales ante el IHSS y el RAP antes de contratar al primer trabajador, y ante el INFOP cuando corresponda por el número de trabajadores."
       },
       {
         q: "¿Mi empresa ya existe cuando el abogado me entrega la escritura?",
