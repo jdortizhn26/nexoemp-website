@@ -87,6 +87,126 @@ window.NEXO_ARTICLES = [
     ]
   },
   {
+    slug: "reglamento-interno-de-trabajo-honduras",
+    title: "Reglamento interno de trabajo en Honduras: quién debe tenerlo, qué incluye y cómo se aprueba",
+    metaTitle: "Reglamento interno de trabajo en Honduras: quién lo necesita",
+    category: "Laboral",
+    date: "2026-11-30",
+    author: "Dirección profesional",
+    cluster: "laboral",
+    relacionados: [
+      "contrato-de-trabajo-honduras-tipos-requisitos",
+      "jornada-de-trabajo-horas-extras-honduras",
+      "obligaciones-laborales-empleador-honduras",
+    ],
+    intent: "Saber si su empresa está obligada a tener reglamento interno de trabajo, qué debe contener, cómo se aprueba y qué sanciones permite.",
+    excerpt: "El Código del Trabajo lo exige desde más de 5 trabajadores permanentes en un comercio. Quién está obligado, qué debe incluir y qué sanciones permite.",
+    tldr: [
+      "Está obligado a tener reglamento de trabajo el patrono que ocupe más de 5 trabajadores permanentes en una empresa comercial, más de 10 en una industrial o mixta y más de 20 en una agrícola, ganadera o forestal (art. 88 del Código del Trabajo).",
+      "El reglamento lo aprueba la Secretaría de Trabajo y Seguridad Social después de oír a los trabajadores, y lo mismo vale para cada reforma (art. 89).",
+      "El patrono no puede imponer sanciones que no estén previstas en el reglamento, el contrato, el pacto o la convención colectiva (art. 94), ni descontar multas del salario (art. 92).",
+      "La suspensión sin goce de salario no puede pasar de 8 días ni aplicarse sin oír antes al trabajador (art. 92, numeral 9)."
+    ],
+    faq: [
+      {
+        q: "¿Desde cuántos trabajadores es obligatorio el reglamento interno de trabajo en Honduras?",
+        a: "Según el artículo 88 del Código del Trabajo, cuando el patrono ocupa más de cinco trabajadores permanentes en una empresa comercial, más de diez en una industrial, más de veinte en una agrícola, ganadera o forestal, y más de diez en una empresa mixta."
+      },
+      {
+        q: "¿Puedo descontarle una multa del salario a un trabajador que llega tarde?",
+        a: "No. El artículo 92, numeral 9, del Código del Trabajo prohíbe descontar suma alguna del salario en concepto de multa. Las sanciones posibles son las previstas en el reglamento o en el contrato, y la suspensión sin goce de salario no puede pasar de ocho días ni aplicarse sin oír antes al trabajador."
+      },
+      {
+        q: "¿Quién aprueba el reglamento interno de trabajo?",
+        a: "La Secretaría de Trabajo y Seguridad Social, que antes de aprobarlo debe oír a los interesados por medio de los representantes que designen. La misma regla se aplica a cada modificación o derogatoria del reglamento (art. 89)."
+      },
+      {
+        q: "¿El reglamento forma parte del contrato de cada trabajador?",
+        a: "Sí. El artículo 90 dispone que el reglamento hace parte del contrato individual de cada trabajador del establecimiento, salvo estipulación en contrario, que solo puede ser favorable al trabajador."
+      }
+    ]
+  },
+  {
+    slug: "contrato-de-trabajo-honduras-tipos-requisitos",
+    title: "Contrato de trabajo en Honduras: cuándo debe ser escrito, tipos y período de prueba",
+    metaTitle: "Contrato de trabajo en Honduras: requisitos, tipos y prueba",
+    category: "Laboral",
+    date: "2026-11-30",
+    author: "Dirección profesional",
+    cluster: "laboral",
+    relacionados: [
+      "reglamento-interno-de-trabajo-honduras",
+      "jornada-de-trabajo-horas-extras-honduras",
+      "prestaciones-laborales-fin-de-contrato-honduras",
+    ],
+    intent: "Saber cuándo un contrato de trabajo debe constar por escrito, qué debe contener, cuándo vale un plazo fijo y cómo funciona el período de prueba.",
+    excerpt: "Cuándo debe ser escrito, qué debe decir, cuándo vale un plazo fijo y cómo funciona el período de prueba de hasta 60 días, según el Código del Trabajo.",
+    tldr: [
+      "Hay contrato de trabajo cuando concurren trabajo personal, subordinación y salario, sin importar el nombre que se le dé (art. 20 del Código del Trabajo).",
+      "Debe constar por escrito, salvo en el servicio doméstico, los trabajos accidentales de hasta 60 días, ciertas obras de poco valor y las labores agrícolas o ganaderas (arts. 36 y 39). Si falta el papel, el contrato sigue valiendo.",
+      "El plazo fijo y la obra determinada son la excepción: en labores permanentes, el contrato se tiene por tiempo indefinido si la causa subsiste al vencer (art. 47).",
+      "El período de prueba no puede pasar de 60 días y debe pactarse por escrito; durante él cualquiera de las partes puede terminar el contrato sin responsabilidad (arts. 49, 50 y 52)."
+    ],
+    faq: [
+      {
+        q: "¿Es válido un contrato de trabajo verbal en Honduras?",
+        a: "Sí, en los casos del artículo 39 del Código del Trabajo: servicio doméstico, trabajos accidentales o temporales de hasta 60 días, obra determinada de valor no mayor de L 200.00 con plazo de entrega de hasta 60 días, y labores agrícolas o ganaderas que no sean de empresas industriales o comerciales. En los demás casos debe ser escrito, aunque la falta del documento no invalida el contrato (art. 36)."
+      },
+      {
+        q: "¿Puedo renovar contratos de tres meses una y otra vez?",
+        a: "En labores permanentes de la empresa, no sin riesgo: si al vencer el contrato subsisten la causa que le dio origen o la materia del trabajo, se considera celebrado por tiempo indefinido aunque diga lo contrario (art. 47). Además, si el trabajador sigue laborando sin oposición del patrono, el contrato se prorroga tácitamente (art. 48)."
+      },
+      {
+        q: "¿Qué pasa si el período de prueba no quedó por escrito?",
+        a: "El artículo 50 exige que el período de prueba se estipule por escrito; si no se hizo, los servicios se rigen por las normas generales del contrato de trabajo, es decir, no hay período de prueba. La excepción es el servicio doméstico, donde se presume como prueba los primeros 15 días."
+      },
+      {
+        q: "¿El trabajador en período de prueba tiene prestaciones?",
+        a: "Sí. Según el artículo 52, goza de todas las prestaciones excepto el preaviso y la indemnización por despido, y el período de prueba es remunerado (art. 49)."
+      }
+    ]
+  },
+  {
+    slug: "jornada-de-trabajo-horas-extras-honduras",
+    title: "Jornada de trabajo y horas extras en Honduras: límites legales y cómo se pagan",
+    metaTitle: "Horas extras en Honduras: jornada máxima y cómo se pagan",
+    category: "Laboral",
+    date: "2026-11-30",
+    author: "Dirección profesional",
+    cluster: "laboral",
+    relacionados: [
+      "contrato-de-trabajo-honduras-tipos-requisitos",
+      "reglamento-interno-de-trabajo-honduras",
+      "calcular-sueldo-neto-honduras",
+    ],
+    intent: "Conocer la jornada máxima legal en Honduras, cuánto se paga cada tipo de hora extra y qué límites tiene el trabajo extraordinario.",
+    excerpt: "Jornada diurna de 8 horas y 44 semanales, nocturna de 6 y mixta de 7; recargos de 25 %, 50 % y 75 % y tope de 12 horas diarias, según el Código del Trabajo.",
+    tldr: [
+      "La jornada diurna no puede pasar de 8 horas diarias y 44 semanales, pagadas como 48; la nocturna, de 6 horas y 36 semanales; y la mixta, de 7 horas y 42 semanales (arts. 321 y 322 del Código del Trabajo).",
+      "La hora extra se paga con 25 % de recargo si es diurna, 50 % si es nocturna y 75 % si prolonga una jornada nocturna (art. 330).",
+      "La jornada ordinaria más la extraordinaria no puede pasar de 12 horas al día, salvo siniestro o riesgo inminente (art. 332), y nadie puede hacer horas extras más de 4 veces por semana (art. 333).",
+      "Las horas extras se registran en la planilla separadas del trabajo ordinario (art. 335), y el trabajo en el día de descanso o en feriado se paga doble (art. 340)."
+    ],
+    faq: [
+      {
+        q: "¿Cuánto se paga una hora extra en Honduras?",
+        a: "Según el artículo 330 del Código del Trabajo, con un recargo del 25 % sobre el salario de la jornada diurna si se trabaja en período diurno, del 50 % sobre ese mismo salario si se trabaja en período nocturno, y del 75 % sobre el salario de la jornada nocturna cuando la hora extra prolonga una jornada nocturna."
+      },
+      {
+        q: "¿Cuántas horas extras puede trabajar una persona al día?",
+        a: "La jornada extraordinaria, sumada a la ordinaria, no puede exceder de 12 horas diarias, salvo siniestro o riesgo inminente (art. 332). Además, el patrono no puede permitir horas extras a un mismo trabajador más de cuatro veces por semana, y en trabajos peligrosos o insalubres no se permiten (art. 333)."
+      },
+      {
+        q: "¿Los gerentes y el personal de confianza cobran horas extras?",
+        a: "Quienes desempeñan cargos de dirección, de confianza o de manejo están excluidos de la jornada máxima legal (art. 325), pero no pueden ser obligados a permanecer más de 12 horas diarias y tienen derecho a un descanso mínimo de hora y media dentro de la jornada. Los vigilantes y celadores no se consideran empleados de confianza, según la interpretación del Decreto 21 de 1963."
+      },
+      {
+        q: "¿Se pagan las horas extras usadas para corregir un error propio?",
+        a: "No. El artículo 331 dispone que no se remuneran las horas extraordinarias que el trabajador ocupe en subsanar errores imputables solo a él, cometidos durante la jornada ordinaria."
+      }
+    ]
+  },
+  {
     slug: "cuanto-se-paga-de-isr-en-honduras",
     title: "¿Cuánto se paga de ISR en Honduras? Así funciona el impuesto sobre la renta",
     metaTitle: "Cuánto se paga de ISR en Honduras: tabla 2026 y cálculo",
@@ -261,7 +381,7 @@ window.NEXO_ARTICLES = [
   {
     slug: "comerciante-individual-vs-sociedad",
     title: "Comerciante individual o sociedad mercantil: cuál conviene en Honduras",
-    metaTitle: "Comerciante individual vs. sociedad en Honduras: cuál conviene",
+    metaTitle: "¿Comerciante individual o sociedad? Qué conviene en Honduras",
     category: "Guía",
     date: "2026-07-01",
     updated: "2026-11-21",
@@ -293,7 +413,7 @@ window.NEXO_ARTICLES = [
   {
     slug: "obligaciones-laborales-empleador-honduras",
     title: "Obligaciones laborales del empleador en Honduras: el costo real de contratar en regla",
-    metaTitle: "Obligaciones laborales en Honduras: IHSS, RAP, INFOP e ISR",
+    metaTitle: "Cuánto cuesta un empleado en Honduras: IHSS, RAP e INFOP",
     category: "Laboral",
     date: "2026-06-27",
     updated: "2026-11-21",
@@ -508,7 +628,7 @@ window.NEXO_ARTICLES = [
   {
     slug: "que-es-el-rtn-y-como-obtenerlo-sar",
     title: "Qué es el RTN y cómo obtenerlo ante el SAR",
-    metaTitle: "RTN en Honduras: qué es, para qué sirve y cómo obtenerlo",
+    metaTitle: "Cómo sacar el RTN en Honduras: requisitos y pasos",
     category: "Guía",
     date: "2026-06-10",
     updated: "2026-11-27",
@@ -587,24 +707,24 @@ window.NEXO_ARTICLES = [
   {
     slug: "constituir-sociedad-honduras-ruta-formalizacion",
     title: "Constituir una sociedad en Honduras: la ruta completa de formalización",
-    metaTitle: "Constituir una sociedad en Honduras: pasos y orden correcto",
+    metaTitle: "Cómo abrir una empresa en Honduras: pasos en orden",
     category: "Guía",
     date: "2026-05-28",
-    updated: "2026-11-21",
+    updated: "2026-11-30",
     author: "Dirección profesional",
     cluster: "formalizacion",
     intent: "Conocer el orden correcto de los trámites para constituir y formalizar una empresa en Honduras.",
-    excerpt: "Del pacto social a la operación legal: el orden correcto de inscripciones ante el Instituto de la Propiedad, el SAR, IHSS, RAP, INFOP y la municipalidad — y los errores que más cuestan después.",
+    excerpt: "Del pacto social a la operación legal: el orden correcto de inscripciones ante el Instituto de la Propiedad, el SAR, la municipalidad, la autoridad del rubro, IHSS, RAP e INFOP — y los errores que más cuestan después.",
     tldr: [
       "El acto de constitución (por lo general, la escritura ante notario) es el punto de partida, no la meta: la sociedad opera con plena regularidad cuando se inscribe en el Registro Mercantil del Instituto de la Propiedad.",
-      "El orden importa: inscripción en el Registro Público Mercantil, solicitud del RTN ante el SAR, autorización de facturación, inscripciones laborales y permiso de operación municipal.",
+      "El orden importa: inscripción en el Registro Público Mercantil, solicitud del RTN ante el SAR, autorización de facturación, permiso de operación municipal, licencias especiales según el rubro (como la sanitaria de la ARSA) e inscripciones laborales ante el IHSS, el RAP y el INFOP.",
       "Las decisiones del pacto social —tipo de sociedad, capital, facultades— son caras de cambiar después: conviene diseñarlas pensando en el crecimiento.",
       "Las obligaciones laborales corren desde la primera contratación, no cuando la empresa se acomode."
     ],
     faq: [
       {
         q: "¿Cuáles son los pasos para constituir una sociedad en Honduras?",
-        a: "En orden: constitución de la sociedad (por lo general, escritura pública ante notario) e inscripción en el Registro Público Mercantil del Instituto de la Propiedad; solicitud del RTN ante el SAR; autorización de facturación; inscripciones laborales ante el IHSS y el RAP cuando haya personal, y ante el INFOP cuando corresponda por el número de trabajadores; y permiso de operación municipal."
+        a: "En orden: constitución de la sociedad (por lo general, escritura pública ante notario) e inscripción en el Registro Público Mercantil del Instituto de la Propiedad; solicitud del RTN ante el SAR; autorización de facturación; permiso de operación municipal; licencias especiales según el rubro, como la licencia sanitaria de la ARSA, que puede tramitarse en paralelo al permiso municipal; e inscripciones laborales ante el IHSS y el RAP antes de contratar al primer trabajador, y ante el INFOP cuando corresponda por el número de trabajadores."
       },
       {
         q: "¿Mi empresa ya existe cuando el abogado me entrega la escritura?",
