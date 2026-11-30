@@ -43,6 +43,50 @@
    ════════════════════════════════════════════════════════════════ */
 window.NEXO_ARTICLES = [
   {
+    slug: "amnistia-tributaria-honduras-decreto-226-2026",
+    title: "Amnistía 2026 en Honduras: qué perdona el Decreto 226-2026 y cómo acogerse antes del 31 de diciembre",
+    metaTitle: "Amnistía tributaria Honduras 2026: Decreto 226-2026 hasta el 31 de diciembre",
+    category: "Decretos",
+    date: "2026-11-30",
+    author: "Dirección profesional",
+    cluster: "fiscal",
+    relacionados: [
+      "multas-comunes-sar-como-evitarlas",
+      "impuestos-empresa-honduras-isv-isr-retenciones",
+      "obligaciones-laborales-empleador-honduras",
+    ],
+    intent: "Saber si puede acogerse a la amnistía vigente en Honduras, qué le perdona y qué tiene que pagar antes del 31 de diciembre de 2026.",
+    excerpt: "El Decreto 226-2026 perdona hasta el 31 de diciembre de 2026 las multas, recargos e intereses de deudas con el SAR, el IHSS, las municipalidades, el Instituto de la Propiedad, el servicio de agua y la ENEE. La deuda principal sí se paga. Le explicamos quién califica y qué hacer.",
+    tldr: [
+      "El Decreto 226-2026, publicado en La Gaceta 37,284 el 2 de noviembre de 2026, concede hasta el 31 de diciembre de 2026 seis amnistías: tributaria (SAR), IHSS, municipal, vehicular, agua potable y energía eléctrica.",
+      "Se perdonan las multas, los recargos y los intereses; el impuesto, la cotización o el consumo adeudado se tiene que pagar o, donde el decreto lo permite, documentar en un convenio o plan de pago.",
+      "Ante el SAR cubre las obligaciones materiales y formales incumplidas hasta el 31 de diciembre de 2025: declaraciones no presentadas e impuestos pagados tarde, en parte o no pagados.",
+      "Quien no pague los tributos pendientes en el plazo y el monto que correspondan no obtiene el beneficio y responde por lo adeudado (Art. 1)."
+    ],
+    faq: [
+      {
+        q: "¿Hasta cuándo está vigente la amnistía tributaria en Honduras?",
+        a: "Hasta el 31 de diciembre de 2026. El Decreto 226-2026 se publicó en el Diario Oficial La Gaceta número 37,284 el 2 de noviembre de 2026 y entró en vigencia ese mismo día, según su artículo 8."
+      },
+      {
+        q: "¿La amnistía del SAR perdona el impuesto?",
+        a: "No. Exonera las multas, los recargos y los intereses, pero para ser beneficiario hay que pagar los tributos pendientes en el plazo, tiempo y monto que correspondan según el tipo de impuesto o la ley aplicable (Art. 1 del Decreto 226-2026)."
+      },
+      {
+        q: "¿Qué deudas con el SAR cubre la amnistía?",
+        a: "Las obligaciones materiales, como el pago de impuestos, y las formales, como presentar declaraciones, incumplidas hasta el 31 de diciembre de 2025. También cubre a quien cumplió pero pagó tarde, en parte o dejó pendiente el pago y fue sancionado con multas, recargos e intereses."
+      },
+      {
+        q: "¿Puedo hacer un arreglo de pago con el IHSS bajo la amnistía?",
+        a: "Sí. El patrono en mora debe pagar la deuda principal o documentarla y garantizarla hasta el 31 de diciembre de 2026; las condiciones y los plazos de pago los establece el IHSS en su reglamentación (Art. 2)."
+      },
+      {
+        q: "¿La amnistía municipal aplica en todas las municipalidades?",
+        a: "Sí. El artículo 3 la concede en todas las municipalidades del país: perdona multas, recargos, intereses y sobretasas por mora en tributos, tasas y contribuciones municipales, también a quien ya tiene un plan de pago, y amplía en 30 días el descuento por pronto pago."
+      }
+    ]
+  },
+  {
     slug: "cuanto-se-paga-de-isr-en-honduras",
     title: "¿Cuánto se paga de ISR en Honduras? Así funciona el impuesto sobre la renta",
     metaTitle: "Cuánto se paga de ISR en Honduras: tabla 2026 y cálculo",

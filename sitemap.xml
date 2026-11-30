@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://nexoemp.com/analisis/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -135,6 +135,12 @@
   <url>
     <loc>https://nexoemp.com/analisis/gastos-deducibles-isr-honduras.html</loc>
     <lastmod>2026-11-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nexoemp.com/analisis/amnistia-tributaria-honduras-decreto-226-2026.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
