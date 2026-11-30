@@ -261,7 +261,7 @@ window.NEXO_ARTICLES = [
   {
     slug: "comerciante-individual-vs-sociedad",
     title: "Comerciante individual o sociedad mercantil: cuál conviene en Honduras",
-    metaTitle: "Comerciante individual vs. sociedad en Honduras: cuál conviene",
+    metaTitle: "¿Comerciante individual o sociedad? Qué conviene en Honduras",
     category: "Guía",
     date: "2026-07-01",
     updated: "2026-11-21",
@@ -293,7 +293,7 @@ window.NEXO_ARTICLES = [
   {
     slug: "obligaciones-laborales-empleador-honduras",
     title: "Obligaciones laborales del empleador en Honduras: el costo real de contratar en regla",
-    metaTitle: "Obligaciones laborales en Honduras: IHSS, RAP, INFOP e ISR",
+    metaTitle: "Cuánto cuesta un empleado en Honduras: IHSS, RAP e INFOP",
     category: "Laboral",
     date: "2026-06-27",
     updated: "2026-11-21",
@@ -508,7 +508,7 @@ window.NEXO_ARTICLES = [
   {
     slug: "que-es-el-rtn-y-como-obtenerlo-sar",
     title: "Qué es el RTN y cómo obtenerlo ante el SAR",
-    metaTitle: "RTN en Honduras: qué es, para qué sirve y cómo obtenerlo",
+    metaTitle: "Cómo sacar el RTN en Honduras: requisitos y pasos",
     category: "Guía",
     date: "2026-06-10",
     updated: "2026-11-27",
@@ -587,24 +587,24 @@ window.NEXO_ARTICLES = [
   {
     slug: "constituir-sociedad-honduras-ruta-formalizacion",
     title: "Constituir una sociedad en Honduras: la ruta completa de formalización",
-    metaTitle: "Constituir una sociedad en Honduras: pasos y orden correcto",
+    metaTitle: "Cómo abrir una empresa en Honduras: pasos en orden",
     category: "Guía",
     date: "2026-05-28",
-    updated: "2026-11-21",
+    updated: "2026-11-30",
     author: "Dirección profesional",
     cluster: "formalizacion",
     intent: "Conocer el orden correcto de los trámites para constituir y formalizar una empresa en Honduras.",
-    excerpt: "Del pacto social a la operación legal: el orden correcto de inscripciones ante el Instituto de la Propiedad, el SAR, IHSS, RAP, INFOP y la municipalidad — y los errores que más cuestan después.",
+    excerpt: "Del pacto social a la operación legal: el orden correcto de inscripciones ante el Instituto de la Propiedad, el SAR, la municipalidad, la autoridad del rubro, IHSS, RAP e INFOP — y los errores que más cuestan después.",
     tldr: [
       "El acto de constitución (por lo general, la escritura ante notario) es el punto de partida, no la meta: la sociedad opera con plena regularidad cuando se inscribe en el Registro Mercantil del Instituto de la Propiedad.",
-      "El orden importa: inscripción en el Registro Público Mercantil, solicitud del RTN ante el SAR, autorización de facturación, inscripciones laborales y permiso de operación municipal.",
+      "El orden importa: inscripción en el Registro Público Mercantil, solicitud del RTN ante el SAR, autorización de facturación, permiso de operación municipal, licencias especiales según el rubro (como la sanitaria de la ARSA) e inscripciones laborales ante el IHSS, el RAP y el INFOP.",
       "Las decisiones del pacto social —tipo de sociedad, capital, facultades— son caras de cambiar después: conviene diseñarlas pensando en el crecimiento.",
       "Las obligaciones laborales corren desde la primera contratación, no cuando la empresa se acomode."
     ],
     faq: [
       {
         q: "¿Cuáles son los pasos para constituir una sociedad en Honduras?",
-        a: "En orden: constitución de la sociedad (por lo general, escritura pública ante notario) e inscripción en el Registro Público Mercantil del Instituto de la Propiedad; solicitud del RTN ante el SAR; autorización de facturación; inscripciones laborales ante el IHSS y el RAP cuando haya personal, y ante el INFOP cuando corresponda por el número de trabajadores; y permiso de operación municipal."
+        a: "En orden: constitución de la sociedad (por lo general, escritura pública ante notario) e inscripción en el Registro Público Mercantil del Instituto de la Propiedad; solicitud del RTN ante el SAR; autorización de facturación; permiso de operación municipal; licencias especiales según el rubro, como la licencia sanitaria de la ARSA; e inscripciones laborales ante el IHSS y el RAP antes de contratar al primer trabajador, y ante el INFOP cuando corresponda por el número de trabajadores."
       },
       {
         q: "¿Mi empresa ya existe cuando el abogado me entrega la escritura?",
