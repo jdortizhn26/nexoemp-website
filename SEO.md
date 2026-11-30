@@ -131,6 +131,37 @@ portada y en el botón de mapa de `/contadores/`).
   y una inmobiliaria «Nexo Business» en San Pedro Sula: el nombre se escribe
   siempre completo, «Nexo Empresarial».
 
+**30. WhatsApp Business en el 3326-9814.** Va antes que las redes, porque
+todos los botones del sitio, el perfil de Google y los artículos terminan en
+ese número (`wa.me/50433269814`).
+
+- Pasar el mismo número a la aplicación WhatsApp Business (gratuita),
+  respaldando antes los chats. Al conservar el número no hay que cambiar
+  ningún enlace del sitio.
+- No usar la API de WhatsApp Business (plataforma de Meta) con este número
+  sin revisar antes si deja de funcionar en la aplicación del celular.
+- Configurar: perfil de empresa (dirección, horario, sitio, correo), saludo
+  automático, mensaje de ausencia fuera de horario, respuestas rápidas para
+  los mensajes prellenados del sitio (RTN, amnistía, laboral) y etiquetas
+  para separar empleador, trabajador, RTN y amnistía.
+- Después de convertirlo, enviar desde otro teléfono uno de los mensajes
+  prellenados del sitio y confirmar que llega y que responde el saludo.
+
+**31. Redes sociales: Facebook, Instagram y TikTok.** En dos etapas:
+
+- Primero Facebook e Instagram, desde una sola cuenta de Meta Business
+  Suite vinculada al WhatsApp Business del punto 30, con el mismo nombre de
+  usuario en las dos.
+- TikTok después, cuando haya ritmo de publicación sostenido en las otras
+  dos: un perfil abandonado resta más credibilidad que no tenerlo.
+- Antes de crear: confirmar que el mismo nombre de usuario está libre en las
+  tres y revisar las reglas de publicidad del Colegio de Abogados de
+  Honduras para la firma.
+- El contenido sale de los artículos de `/analisis/`: cada uno da un
+  carrusel o un video corto con enlace al artículo.
+- Al abrir cada perfil: agregarlo al `sameAs` de la portada, al pie del
+  sitio y al Perfil de Empresa de Google.
+
 ## Cómo se mantiene
 
 - Publicar un artículo: `assets/articles.js` + `node scripts/nuevo-articulo.mjs`
