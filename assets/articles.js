@@ -43,6 +43,142 @@
    ════════════════════════════════════════════════════════════════ */
 window.NEXO_ARTICLES = [
   {
+    slug: "reformas-lavado-de-activos-decreto-321-2026",
+    title: "Reformas antilavado en Honduras: qué cambia con el Decreto 321-2026 para empresas, profesionales y activos virtuales",
+    metaTitle: "Decreto 321-2026: reformas a la Ley contra el Lavado de Activos",
+    category: "Decretos",
+    date: "2026-12-13",
+    author: "Dirección profesional",
+    cluster: "formalizacion",
+    relacionados: [
+      "constituir-sociedad-honduras-ruta-formalizacion",
+      "contador-externo-o-departamento-contable",
+      "comerciante-individual-vs-sociedad",
+    ],
+    intent: "Saber si su negocio o su profesión queda obligado por las reformas antilavado vigentes desde el 8 de diciembre de 2026, qué obligaciones y multas trae y qué cambia para los activos virtuales.",
+    excerpt: "El Decreto 321-2026 reforma la Ley Especial contra el Lavado de Activos y la ley de las APNFD, vigente desde el 8 de diciembre de 2026. Le explicamos quién queda obligado, qué debe tener en orden, cuánto pueden ser las multas y cómo se regularán los proveedores de activos virtuales.",
+    tldr: [
+      "El Decreto 321-2026, publicado en La Gaceta 37,315 el 8 de diciembre de 2026 y vigente desde ese día (artículo 12), no es una ley nueva: reforma la Ley Especial contra el Lavado de Activos, la Ley de APNFD, la Ley sobre Privación Definitiva del Dominio y un artículo de la Ley del Sistema Financiero.",
+      "Abogados, notarios y contadores públicos son APNFD solo cuando preparan o realizan para sus clientes operaciones de compraventa de inmuebles, administración de dinero o activos, creación o compraventa de sociedades y servicios societarios como domicilio o socio nominal; la sola colegiación no obliga a registrarse ante la CNBS.",
+      "Las APNFD deben registrarse una vez ante la CNBS, actualizar el registro cada año, tener un programa de cumplimiento proporcional a su tamaño y conservar los registros cinco años; la multa llega hasta 50 salarios mínimos promedio por infracción.",
+      "Crea el Registro de Proveedores de Servicios de Activos Virtuales (REPSAV) a cargo de la CNBS para las personas jurídicas que intercambian, transfieren o custodian activos virtuales para terceros, con plazos de adecuación antes de poder sancionar."
+    ],
+    faq: [
+      {
+        q: "¿El Decreto 321-2026 es una nueva ley contra el lavado de activos?",
+        a: "No. Reforma la Ley Especial contra el Lavado de Activos (Decreto 144-2014), la Ley para la Regulación de Actividades y Profesiones No Financieras Designadas (Decreto 131-2014), la Ley sobre Privación Definitiva del Dominio de Bienes de Origen Ilícito (Decreto 27-2010) y el artículo 127 de la Ley del Sistema Financiero. Las leyes anteriores siguen vigentes con su nuevo texto."
+      },
+      {
+        q: "¿Desde cuándo rigen las reformas antilavado de 2026?",
+        a: "Desde el 8 de diciembre de 2026, día en que se publicaron en La Gaceta número 37,315. El artículo 12 del Decreto 321-2026 dispone que entra en vigencia a partir de su publicación."
+      },
+      {
+        q: "¿Un contador o un abogado tiene que registrarse como APNFD ante la CNBS?",
+        a: "Solo si prepara o realiza para sus clientes alguna de las operaciones que enumera el artículo 3 de la Ley de APNFD, como la compraventa de inmuebles, la administración de dinero o activos o la creación y compraventa de sociedades. El artículo 11 aclara que la sola colegiación o el exequátur no obligan a inscribirse si no se ejerce una actividad cubierta."
+      },
+      {
+        q: "¿Cuánto es la multa para una APNFD que incumple?",
+        a: "Hasta 50 salarios mínimos promedio vigentes por cada infracción acreditada, según su gravedad y el tamaño y los recursos del obligado (artículo 25 de la Ley de APNFD). Para faltas leves caben medidas correctivas o amonestación, y la CNBS debe emitir el reglamento de sanciones antes de imponerlas."
+      },
+      {
+        q: "¿Qué cambia para las criptomonedas en Honduras?",
+        a: "Las personas jurídicas que intercambian, transfieren o custodian activos virtuales para terceros pasan a ser Proveedores de Servicios de Activos Virtuales (PSAV), supervisados por la CNBS, y deben inscribirse en el nuevo registro REPSAV. La CNBS tiene hasta cuatro meses para habilitarlo y, desde que lo anuncie, los operadores existentes tienen tres meses para inscribirse sin ser sancionados por falta de registro antes de ese plazo."
+      },
+      {
+        q: "¿Puede un banco cerrarme la cuenta solo porque una autoridad pidió información?",
+        a: "No. El nuevo artículo 6-A prohíbe limitar, restringir, rechazar o terminar una relación únicamente por un requerimiento de autoridad competente, y el artículo 27 lo prohíbe por el solo hecho de haber enviado un reporte de operación sospechosa. La decisión debe basarse en un análisis de riesgo individual y documentado."
+      }
+    ]
+  },
+  {
+    slug: "recibo-por-honorarios-oficina-virtual-sar",
+    title: "Recibo por honorarios en Honduras: desde el 6 de enero de 2027 solo se emite en la Oficina Virtual del SAR",
+    metaTitle: "Recibo por honorarios en la Oficina Virtual del SAR: obligatorio en 2027",
+    category: "Fiscal / SAR",
+    date: "2026-12-13",
+    author: "Dirección profesional",
+    cluster: "fiscal",
+    relacionados: [
+      "acuerdo-739-2026-reforma-regimen-facturacion",
+      "facturacion-conforme-sar-honduras",
+      "que-es-el-rtn-y-como-obtenerlo-sar",
+    ],
+    intent: "Saber desde cuándo debe emitir sus recibos por honorarios en la Oficina Virtual del SAR, si todavía puede usar los recibos impresos y qué hacer con los que le sobren.",
+    excerpt: "El Acuerdo 739-2026 obliga a emitir los recibos por honorarios profesionales solo en la Oficina Virtual del SAR. Desde el 6 de enero de 2027 los talonarios de imprenta dejan de servir, aunque su CAI siga vigente, y los que sobren se notifican hasta el 12 de febrero.",
+    tldr: [
+      "El Acuerdo 739-2026, publicado en La Gaceta 37,314 el 7 de diciembre de 2026, obliga a emitir los Recibos por Honorarios Profesionales y las Constancias de Donación exclusivamente en la Oficina Virtual del SAR (artículos 47 y 53-A del Reglamento del Régimen de Facturación).",
+      "El acuerdo entra en vigor a los 30 días calendario de su publicación; el SAR comunicó a los contribuyentes que la obligación rige desde el 6 de enero de 2027.",
+      "Desde esa fecha los recibos de imprenta no se pueden usar, aunque no haya llegado su fecha límite de emisión ni se haya agotado el rango autorizado (artículo 76).",
+      "Los recibos impresos que le sobren se notifican como no utilizados dentro de los primeros 10 días hábiles de febrero de 2027: a más tardar el viernes 12 de febrero."
+    ],
+    faq: [
+      {
+        q: "¿Desde cuándo es obligatorio emitir el recibo por honorarios en la Oficina Virtual del SAR?",
+        a: "Desde el 6 de enero de 2027. El Acuerdo 739-2026 se publicó en La Gaceta el 7 de diciembre de 2026 y entra en vigor dentro de los 30 días calendario siguientes (artículo 4); el SAR fijó esa fecha en su comunicación a los contribuyentes."
+      },
+      {
+        q: "¿Puedo seguir usando mis recibos por honorarios impresos si el CAI sigue vigente?",
+        a: "No. Según el artículo 76 del Reglamento del Régimen de Facturación, reformado por el Acuerdo 739-2026, desde que es obligatorio emitir por la Oficina Virtual no se pueden usar documentos de otra modalidad, aunque no se haya alcanzado la fecha límite de emisión ni finalizado el rango autorizado."
+      },
+      {
+        q: "¿Qué hago con los recibos por honorarios impresos que no usé?",
+        a: "Debe notificar su no utilización al SAR dentro de los primeros 10 días hábiles del mes siguiente a la entrada en vigor de la obligación (artículo 76). El SAR indicó que la notificación se hace en la Oficina Virtual y que el plazo vence el 12 de febrero de 2027."
+      },
+      {
+        q: "¿Cómo se anula un recibo por honorarios emitido en la Oficina Virtual?",
+        a: "Desde la misma plataforma del SAR, en la interfaz de administración de documentos que esta disponga (artículo 41). Ya no se escribe la leyenda ANULADA sobre un papel, como se hace con los documentos impresos."
+      },
+      {
+        q: "¿Tengo que imprimir original y copia del recibo emitido en la Oficina Virtual?",
+        a: "No. El artículo 5 del Reglamento exige original y copia para los comprobantes impresos, pero aclara que esa obligación no aplica a los documentos fiscales emitidos por la Oficina Virtual."
+      }
+    ]
+  },
+  {
+    slug: "acuerdo-739-2026-reforma-regimen-facturacion",
+    title: "Acuerdo 739-2026: qué cambia en el régimen de facturación de Honduras y qué todavía no es obligatorio",
+    metaTitle: "Reforma al Reglamento de Facturación: el Acuerdo 739-2026 explicado",
+    category: "Decretos",
+    date: "2026-12-13",
+    author: "Dirección profesional",
+    cluster: "fiscal",
+    relacionados: [
+      "recibo-por-honorarios-oficina-virtual-sar",
+      "factura-electronica-honduras-que-viene",
+      "facturacion-conforme-sar-honduras",
+    ],
+    intent: "Entender qué reforma el Acuerdo 739-2026 al Reglamento del Régimen de Facturación, qué cambia desde enero de 2027 y qué parte de la facturación electrónica todavía espera otros acuerdos.",
+    excerpt: "El Acuerdo 739-2026 reforma el Reglamento del Régimen de Facturación: lleva los recibos por honorarios a la Oficina Virtual, ajusta la factura prevalorada y fija las reglas de la factura electrónica. Le explicamos qué rige desde enero de 2027 y qué todavía no es obligatorio.",
+    tldr: [
+      "El Acuerdo 739-2026 de la Secretaría de Finanzas, del 11 de noviembre de 2026 y publicado en La Gaceta 37,314 el 7 de diciembre de 2026, reforma el Reglamento del Régimen de Facturación (Acuerdo 481-2017) y entra en vigor a los 30 días calendario de su publicación.",
+      "Lo que aplica de inmediato: los recibos por honorarios y las constancias de donación pasan a emitirse solo en la Oficina Virtual del SAR, y el promotor de un evento debe avisar al SAR con al menos 10 días hábiles de anticipación.",
+      "El acuerdo define la factura electrónica: firma electrónica avanzada, código CAEE, representación gráfica, transmisión al SAR en un máximo de 24 horas y Prestadores de Servicios de Emisión.",
+      "La factura electrónica todavía no es obligatoria: el SAR tiene que emitir otro acuerdo con la obligación y uno más con los protocolos técnicos (artículos 57 y 58); mientras tanto se sigue facturando con CAI."
+    ],
+    faq: [
+      {
+        q: "¿Qué es el Acuerdo 739-2026?",
+        a: "Es la reforma al Reglamento del Régimen de Facturación, Otros Documentos Fiscales y Registro Fiscal de Imprentas (Acuerdo 481-2017). Lo emitió la Secretaría de Finanzas el 11 de noviembre de 2026 y se publicó en La Gaceta número 37,314 el 7 de diciembre de 2026."
+      },
+      {
+        q: "¿Desde cuándo rige el Acuerdo 739-2026?",
+        a: "Su artículo 4 dice que entra en vigor dentro de los 30 días calendario siguientes a su publicación en La Gaceta, que fue el 7 de diciembre de 2026. El SAR comunicó el 6 de enero de 2027 como fecha de inicio de la emisión de recibos por honorarios en la Oficina Virtual."
+      },
+      {
+        q: "¿Con el Acuerdo 739-2026 ya es obligatoria la factura electrónica?",
+        a: "No. El acuerdo regula cómo funcionará, pero el artículo 57 exige que el SAR apruebe otro acuerdo que establezca la obligación de emitir documentos fiscales electrónicos, y el artículo 58 deja para un acuerdo aparte los protocolos técnicos: formato JSON, catálogos, firma y generación del CAEE. Mientras no existan, se sigue facturando con CAI por imprenta o autoimpresor."
+      },
+      {
+        q: "¿Qué es un Prestador de Servicios de Emisión?",
+        a: "Es la persona natural o jurídica que ofrece su sistema a otros obligados tributarios para que emitan y transmitan sus documentos fiscales electrónicos. Debe inscribir su actividad ante el SAR y superar sus pruebas tecnológicas, pero no sustituye al obligado tributario: este sigue siendo el responsable ante el SAR (artículos 4, 54 y 54-A)."
+      },
+      {
+        q: "¿Cuándo es válida una factura electrónica?",
+        a: "Solo cuando el SAR la recibió y la procesó. Los artículos 39 y 54 lo establecen así, y la validez se consulta con el Código de Autorización de Emisión Electrónica (CAEE) en el validador del SAR."
+      }
+    ]
+  },
+  {
     slug: "amnistia-tributaria-honduras-decreto-226-2026",
     title: "Amnistía 2026 en Honduras: qué perdona el Decreto 226-2026 y cómo acogerse antes del 31 de diciembre",
     metaTitle: "Amnistía tributaria Honduras 2026: Decreto 226-2026 hasta el 31 de diciembre",
@@ -560,10 +696,11 @@ window.NEXO_ARTICLES = [
     metaTitle: "Factura electrónica en Honduras: cómo prepararse desde hoy",
     category: "Fiscal / SAR",
     date: "2026-06-13",
-    updated: "2026-11-21",
+    updated: "2026-12-13",
     author: "Dirección profesional",
     cluster: "fiscal",
     relacionados: [
+      "acuerdo-739-2026-reforma-regimen-facturacion",
       "facturacion-conforme-sar-honduras",
     ],
     intent: "Anticipar el cambio hacia la facturación electrónica y saber qué ordenar desde ahora.",
@@ -577,7 +714,7 @@ window.NEXO_ARTICLES = [
     faq: [
       {
         q: "¿Ya es obligatoria la factura electrónica en Honduras?",
-        a: "Solo para los contribuyentes que el SAR notifique. El Reglamento del Régimen de Facturación (Acuerdo 481-2017) ya regula la emisión electrónica y prevé que su uso se vuelva obligatorio por etapas, según el calendario que emitan la Secretaría de Finanzas y el SAR. Quien no ha recibido esa notificación sigue facturando con las modalidades actuales con CAI. Verifique siempre ante el SAR si le ha notificado alguna obligación específica."
+        a: "Todavía no. El Acuerdo 739-2026, publicado en La Gaceta el 7 de diciembre de 2026, reformó el Reglamento del Régimen de Facturación y fijó las reglas de la factura electrónica, pero la obligación llegará por otro acuerdo del SAR, que podrá aplicarla por grupos y con pilotos (artículo 57), y los protocolos técnicos por uno más (artículo 58). Mientras tanto se sigue facturando con CAI por imprenta o autoimpresor. La excepción son los recibos por honorarios y las constancias de donación, que desde el 6 de enero de 2027 se emiten solo en la Oficina Virtual del SAR."
       },
       {
         q: "¿Qué gana una MIPYME al pasar a facturación electrónica?",
