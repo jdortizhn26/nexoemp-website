@@ -345,7 +345,7 @@ window.NEXO_ARTICLES = [
   {
     slug: "cuanto-se-paga-de-isr-en-honduras",
     title: "¿Cuánto se paga de ISR en Honduras? Así funciona el impuesto sobre la renta",
-    metaTitle: "Cuánto se paga de ISR en Honduras: tabla 2026 y cálculo",
+    metaTitle: "Impuesto sobre la renta en Honduras 2026: tabla del SAR",
     category: "Fiscal / SAR",
     date: "2026-11-10",
     updated: "2026-11-21",
@@ -418,7 +418,7 @@ window.NEXO_ARTICLES = [
   {
     slug: "decimo-tercero-y-decimo-cuarto-honduras",
     title: "Décimo tercer y décimo cuarto mes en Honduras: cómo se calculan y cuándo se pagan",
-    metaTitle: "Décimo tercero y décimo cuarto en Honduras: cálculo y fechas",
+    metaTitle: "Décimo tercer y cuarto mes en Honduras: cuándo se pagan",
     category: "Laboral",
     date: "2026-11-10",
     updated: "2026-11-21",
