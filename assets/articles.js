@@ -43,6 +43,54 @@
    ════════════════════════════════════════════════════════════════ */
 window.NEXO_ARTICLES = [
   {
+    slug: "reformas-lavado-de-activos-decreto-321-2026",
+    title: "Reformas antilavado en Honduras: qué cambia con el Decreto 321-2026 para empresas, profesionales y activos virtuales",
+    metaTitle: "Decreto 321-2026: reformas a la Ley contra el Lavado de Activos",
+    category: "Decretos",
+    date: "2026-12-13",
+    author: "Dirección profesional",
+    cluster: "formalizacion",
+    relacionados: [
+      "constituir-sociedad-honduras-ruta-formalizacion",
+      "contador-externo-o-departamento-contable",
+      "comerciante-individual-vs-sociedad",
+    ],
+    intent: "Saber si su negocio o su profesión queda obligado por las reformas antilavado vigentes desde el 8 de diciembre de 2026, qué obligaciones y multas trae y qué cambia para los activos virtuales.",
+    excerpt: "El Decreto 321-2026 reforma la Ley Especial contra el Lavado de Activos y la ley de las APNFD, vigente desde el 8 de diciembre de 2026. Le explicamos quién queda obligado, qué debe tener en orden, cuánto pueden ser las multas y cómo se regularán los proveedores de activos virtuales.",
+    tldr: [
+      "El Decreto 321-2026, publicado en La Gaceta 37,315 el 8 de diciembre de 2026 y vigente desde ese día (artículo 12), no es una ley nueva: reforma la Ley Especial contra el Lavado de Activos, la Ley de APNFD, la Ley sobre Privación Definitiva del Dominio y un artículo de la Ley del Sistema Financiero.",
+      "Abogados, notarios y contadores públicos son APNFD solo cuando preparan o realizan para sus clientes operaciones de compraventa de inmuebles, administración de dinero o activos, creación o compraventa de sociedades y servicios societarios como domicilio o socio nominal; la sola colegiación no obliga a registrarse ante la CNBS.",
+      "Las APNFD deben registrarse una vez ante la CNBS, actualizar el registro cada año, tener un programa de cumplimiento proporcional a su tamaño y conservar los registros cinco años; la multa llega hasta 50 salarios mínimos promedio por infracción.",
+      "Crea el Registro de Proveedores de Servicios de Activos Virtuales (REPSAV) a cargo de la CNBS para las personas jurídicas que intercambian, transfieren o custodian activos virtuales para terceros, con plazos de adecuación antes de poder sancionar."
+    ],
+    faq: [
+      {
+        q: "¿El Decreto 321-2026 es una nueva ley contra el lavado de activos?",
+        a: "No. Reforma la Ley Especial contra el Lavado de Activos (Decreto 144-2014), la Ley para la Regulación de Actividades y Profesiones No Financieras Designadas (Decreto 131-2014), la Ley sobre Privación Definitiva del Dominio de Bienes de Origen Ilícito (Decreto 27-2010) y el artículo 127 de la Ley del Sistema Financiero. Las leyes anteriores siguen vigentes con su nuevo texto."
+      },
+      {
+        q: "¿Desde cuándo rigen las reformas antilavado de 2026?",
+        a: "Desde el 8 de diciembre de 2026, día en que se publicaron en La Gaceta número 37,315. El artículo 12 del Decreto 321-2026 dispone que entra en vigencia a partir de su publicación."
+      },
+      {
+        q: "¿Un contador o un abogado tiene que registrarse como APNFD ante la CNBS?",
+        a: "Solo si prepara o realiza para sus clientes alguna de las operaciones que enumera el artículo 3 de la Ley de APNFD, como la compraventa de inmuebles, la administración de dinero o activos o la creación y compraventa de sociedades. El artículo 11 aclara que la sola colegiación o el exequátur no obligan a inscribirse si no se ejerce una actividad cubierta."
+      },
+      {
+        q: "¿Cuánto es la multa para una APNFD que incumple?",
+        a: "Hasta 50 salarios mínimos promedio vigentes por cada infracción acreditada, según su gravedad y el tamaño y los recursos del obligado (artículo 25 de la Ley de APNFD). Para faltas leves caben medidas correctivas o amonestación, y la CNBS debe emitir el reglamento de sanciones antes de imponerlas."
+      },
+      {
+        q: "¿Qué cambia para las criptomonedas en Honduras?",
+        a: "Las personas jurídicas que intercambian, transfieren o custodian activos virtuales para terceros pasan a ser Proveedores de Servicios de Activos Virtuales (PSAV), supervisados por la CNBS, y deben inscribirse en el nuevo registro REPSAV. La CNBS tiene hasta cuatro meses para habilitarlo y, desde que lo anuncie, los operadores existentes tienen tres meses para inscribirse sin ser sancionados por falta de registro antes de ese plazo."
+      },
+      {
+        q: "¿Puede un banco cerrarme la cuenta solo porque una autoridad pidió información?",
+        a: "No. El nuevo artículo 6-A prohíbe limitar, restringir, rechazar o terminar una relación únicamente por un requerimiento de autoridad competente, y el artículo 27 lo prohíbe por el solo hecho de haber enviado un reporte de operación sospechosa. La decisión debe basarse en un análisis de riesgo individual y documentado."
+      }
+    ]
+  },
+  {
     slug: "recibo-por-honorarios-oficina-virtual-sar",
     title: "Recibo por honorarios en Honduras: desde el 6 de enero de 2027 solo se emite en la Oficina Virtual del SAR",
     metaTitle: "Recibo por honorarios en la Oficina Virtual del SAR: obligatorio en 2027",
