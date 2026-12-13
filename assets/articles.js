@@ -43,6 +43,94 @@
    ════════════════════════════════════════════════════════════════ */
 window.NEXO_ARTICLES = [
   {
+    slug: "recibo-por-honorarios-oficina-virtual-sar",
+    title: "Recibo por honorarios en Honduras: desde el 6 de enero de 2027 solo se emite en la Oficina Virtual del SAR",
+    metaTitle: "Recibo por honorarios en la Oficina Virtual del SAR: obligatorio en 2027",
+    category: "Fiscal / SAR",
+    date: "2026-12-13",
+    author: "Dirección profesional",
+    cluster: "fiscal",
+    relacionados: [
+      "acuerdo-739-2026-reforma-regimen-facturacion",
+      "facturacion-conforme-sar-honduras",
+      "que-es-el-rtn-y-como-obtenerlo-sar",
+    ],
+    intent: "Saber desde cuándo debe emitir sus recibos por honorarios en la Oficina Virtual del SAR, si todavía puede usar los recibos impresos y qué hacer con los que le sobren.",
+    excerpt: "El Acuerdo 739-2026 obliga a emitir los recibos por honorarios profesionales solo en la Oficina Virtual del SAR. Desde el 6 de enero de 2027 los talonarios de imprenta dejan de servir, aunque su CAI siga vigente, y los que sobren se notifican hasta el 12 de febrero.",
+    tldr: [
+      "El Acuerdo 739-2026, publicado en La Gaceta 37,314 el 7 de diciembre de 2026, obliga a emitir los Recibos por Honorarios Profesionales y las Constancias de Donación exclusivamente en la Oficina Virtual del SAR (artículos 47 y 53-A del Reglamento del Régimen de Facturación).",
+      "El acuerdo entra en vigor a los 30 días calendario de su publicación; el SAR comunicó a los contribuyentes que la obligación rige desde el 6 de enero de 2027.",
+      "Desde esa fecha los recibos de imprenta no se pueden usar, aunque no haya llegado su fecha límite de emisión ni se haya agotado el rango autorizado (artículo 76).",
+      "Los recibos impresos que le sobren se notifican como no utilizados dentro de los primeros 10 días hábiles de febrero de 2027: a más tardar el viernes 12 de febrero."
+    ],
+    faq: [
+      {
+        q: "¿Desde cuándo es obligatorio emitir el recibo por honorarios en la Oficina Virtual del SAR?",
+        a: "Desde el 6 de enero de 2027. El Acuerdo 739-2026 se publicó en La Gaceta el 7 de diciembre de 2026 y entra en vigor dentro de los 30 días calendario siguientes (artículo 4); el SAR fijó esa fecha en su comunicación a los contribuyentes."
+      },
+      {
+        q: "¿Puedo seguir usando mis recibos por honorarios impresos si el CAI sigue vigente?",
+        a: "No. Según el artículo 76 del Reglamento del Régimen de Facturación, reformado por el Acuerdo 739-2026, desde que es obligatorio emitir por la Oficina Virtual no se pueden usar documentos de otra modalidad, aunque no se haya alcanzado la fecha límite de emisión ni finalizado el rango autorizado."
+      },
+      {
+        q: "¿Qué hago con los recibos por honorarios impresos que no usé?",
+        a: "Debe notificar su no utilización al SAR dentro de los primeros 10 días hábiles del mes siguiente a la entrada en vigor de la obligación (artículo 76). El SAR indicó que la notificación se hace en la Oficina Virtual y que el plazo vence el 12 de febrero de 2027."
+      },
+      {
+        q: "¿Cómo se anula un recibo por honorarios emitido en la Oficina Virtual?",
+        a: "Desde la misma plataforma del SAR, en la interfaz de administración de documentos que esta disponga (artículo 41). Ya no se escribe la leyenda ANULADA sobre un papel, como se hace con los documentos impresos."
+      },
+      {
+        q: "¿Tengo que imprimir original y copia del recibo emitido en la Oficina Virtual?",
+        a: "No. El artículo 5 del Reglamento exige original y copia para los comprobantes impresos, pero aclara que esa obligación no aplica a los documentos fiscales emitidos por la Oficina Virtual."
+      }
+    ]
+  },
+  {
+    slug: "acuerdo-739-2026-reforma-regimen-facturacion",
+    title: "Acuerdo 739-2026: qué cambia en el régimen de facturación de Honduras y qué todavía no es obligatorio",
+    metaTitle: "Reforma al Reglamento de Facturación: el Acuerdo 739-2026 explicado",
+    category: "Decretos",
+    date: "2026-12-13",
+    author: "Dirección profesional",
+    cluster: "fiscal",
+    relacionados: [
+      "recibo-por-honorarios-oficina-virtual-sar",
+      "factura-electronica-honduras-que-viene",
+      "facturacion-conforme-sar-honduras",
+    ],
+    intent: "Entender qué reforma el Acuerdo 739-2026 al Reglamento del Régimen de Facturación, qué cambia desde enero de 2027 y qué parte de la facturación electrónica todavía espera otros acuerdos.",
+    excerpt: "El Acuerdo 739-2026 reforma el Reglamento del Régimen de Facturación: lleva los recibos por honorarios a la Oficina Virtual, ajusta la factura prevalorada y fija las reglas de la factura electrónica. Le explicamos qué rige desde enero de 2027 y qué todavía no es obligatorio.",
+    tldr: [
+      "El Acuerdo 739-2026 de la Secretaría de Finanzas, del 11 de noviembre de 2026 y publicado en La Gaceta 37,314 el 7 de diciembre de 2026, reforma el Reglamento del Régimen de Facturación (Acuerdo 481-2017) y entra en vigor a los 30 días calendario de su publicación.",
+      "Lo que aplica de inmediato: los recibos por honorarios y las constancias de donación pasan a emitirse solo en la Oficina Virtual del SAR, y el promotor de un evento debe avisar al SAR con al menos 10 días hábiles de anticipación.",
+      "El acuerdo define la factura electrónica: firma electrónica avanzada, código CAEE, representación gráfica, transmisión al SAR en un máximo de 24 horas y Prestadores de Servicios de Emisión.",
+      "La factura electrónica todavía no es obligatoria: el SAR tiene que emitir otro acuerdo con la obligación y uno más con los protocolos técnicos (artículos 57 y 58); mientras tanto se sigue facturando con CAI."
+    ],
+    faq: [
+      {
+        q: "¿Qué es el Acuerdo 739-2026?",
+        a: "Es la reforma al Reglamento del Régimen de Facturación, Otros Documentos Fiscales y Registro Fiscal de Imprentas (Acuerdo 481-2017). Lo emitió la Secretaría de Finanzas el 11 de noviembre de 2026 y se publicó en La Gaceta número 37,314 el 7 de diciembre de 2026."
+      },
+      {
+        q: "¿Desde cuándo rige el Acuerdo 739-2026?",
+        a: "Su artículo 4 dice que entra en vigor dentro de los 30 días calendario siguientes a su publicación en La Gaceta, que fue el 7 de diciembre de 2026. El SAR comunicó el 6 de enero de 2027 como fecha de inicio de la emisión de recibos por honorarios en la Oficina Virtual."
+      },
+      {
+        q: "¿Con el Acuerdo 739-2026 ya es obligatoria la factura electrónica?",
+        a: "No. El acuerdo regula cómo funcionará, pero el artículo 57 exige que el SAR apruebe otro acuerdo que establezca la obligación de emitir documentos fiscales electrónicos, y el artículo 58 deja para un acuerdo aparte los protocolos técnicos: formato JSON, catálogos, firma y generación del CAEE. Mientras no existan, se sigue facturando con CAI por imprenta o autoimpresor."
+      },
+      {
+        q: "¿Qué es un Prestador de Servicios de Emisión?",
+        a: "Es la persona natural o jurídica que ofrece su sistema a otros obligados tributarios para que emitan y transmitan sus documentos fiscales electrónicos. Debe inscribir su actividad ante el SAR y superar sus pruebas tecnológicas, pero no sustituye al obligado tributario: este sigue siendo el responsable ante el SAR (artículos 4, 54 y 54-A)."
+      },
+      {
+        q: "¿Cuándo es válida una factura electrónica?",
+        a: "Solo cuando el SAR la recibió y la procesó. Los artículos 39 y 54 lo establecen así, y la validez se consulta con el Código de Autorización de Emisión Electrónica (CAEE) en el validador del SAR."
+      }
+    ]
+  },
+  {
     slug: "amnistia-tributaria-honduras-decreto-226-2026",
     title: "Amnistía 2026 en Honduras: qué perdona el Decreto 226-2026 y cómo acogerse antes del 31 de diciembre",
     metaTitle: "Amnistía tributaria Honduras 2026: Decreto 226-2026 hasta el 31 de diciembre",
@@ -560,10 +648,11 @@ window.NEXO_ARTICLES = [
     metaTitle: "Factura electrónica en Honduras: cómo prepararse desde hoy",
     category: "Fiscal / SAR",
     date: "2026-06-13",
-    updated: "2026-11-21",
+    updated: "2026-12-13",
     author: "Dirección profesional",
     cluster: "fiscal",
     relacionados: [
+      "acuerdo-739-2026-reforma-regimen-facturacion",
       "facturacion-conforme-sar-honduras",
     ],
     intent: "Anticipar el cambio hacia la facturación electrónica y saber qué ordenar desde ahora.",
@@ -577,7 +666,7 @@ window.NEXO_ARTICLES = [
     faq: [
       {
         q: "¿Ya es obligatoria la factura electrónica en Honduras?",
-        a: "Solo para los contribuyentes que el SAR notifique. El Reglamento del Régimen de Facturación (Acuerdo 481-2017) ya regula la emisión electrónica y prevé que su uso se vuelva obligatorio por etapas, según el calendario que emitan la Secretaría de Finanzas y el SAR. Quien no ha recibido esa notificación sigue facturando con las modalidades actuales con CAI. Verifique siempre ante el SAR si le ha notificado alguna obligación específica."
+        a: "Todavía no. El Acuerdo 739-2026, publicado en La Gaceta el 7 de diciembre de 2026, reformó el Reglamento del Régimen de Facturación y fijó las reglas de la factura electrónica, pero la obligación llegará por otro acuerdo del SAR, que podrá aplicarla por grupos y con pilotos (artículo 57), y los protocolos técnicos por uno más (artículo 58). Mientras tanto se sigue facturando con CAI por imprenta o autoimpresor. La excepción son los recibos por honorarios y las constancias de donación, que desde el 6 de enero de 2027 se emiten solo en la Oficina Virtual del SAR."
       },
       {
         q: "¿Qué gana una MIPYME al pasar a facturación electrónica?",

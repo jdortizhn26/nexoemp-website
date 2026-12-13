@@ -322,6 +322,8 @@ ICONO_POR_SLUG = {
     "libros-contables-obligatorios-honduras": icono_libros,
     "como-leer-estados-financieros": icono_lupa_grafico,
     "factura-electronica-honduras-que-viene": icono_factura_rayo,
+    "acuerdo-739-2026-reforma-regimen-facturacion": icono_factura_rayo,
+    "recibo-por-honorarios-oficina-virtual-sar": icono_factura_check,
     "impuestos-empresa-honduras-isv-isr-retenciones": icono_porcentaje,
     "que-es-el-rtn-y-como-obtenerlo-sar": icono_carnet,
     "facturacion-conforme-sar-honduras": icono_factura_check,
